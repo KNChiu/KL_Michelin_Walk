@@ -12,10 +12,10 @@ var GUIDE = {
     title: "米其林散步指南 — 吉隆坡街頭小吃・六大區域",
     kicker: "最新版精選・26 家必比登推介 BIB GOURMAND",
     h1: '吉隆坡米其林<em>街頭小吃</em>指南<br>六大區域全吃遍',
-    sub: "從市中心步行圈到 Damansara、Kepong、Cheras——六張區域地圖、26 家必比登推介與 4 家老店情懷，每家都有 Google Maps 連結與推薦餐點。走路能到的用走的，遠一點的 Grab 一跳就到。",
+    sub: "從市中心步行圈到 Damansara、Kepong、Cheras——六張區域地圖、26 家必比登推介與 3 家老店情懷，每家都有 Google Maps 連結與推薦餐點。走路能到的用走的，遠一點的 Grab 一跳就到。",
     stats: [
       ["26", "家必比登推介"],
-      ["+4", "家老店情懷"],
+      ["+3", "家老店情懷"],
       ["6", "大區域"],
       ["6", "張手繪地圖"],
     ],
@@ -26,9 +26,9 @@ var GUIDE = {
     ],
     footer: {
       left: `<b>米其林散步指南 — 吉隆坡街頭小吃六大區域</b><br>
-      站點、地址與營業時間整理自 MICHELIN Guide Kuala Lumpur &amp; Penang 官網現行清單（必比登推介 26 家＋老店情懷 4 家）。<br>
+      站點、地址與營業時間整理自 MICHELIN Guide Kuala Lumpur &amp; Penang 官網現行清單（必比登推介 26 家＋老店情懷 3 家）。<br>
       價格與營業時間可能隨季節與店家調整，出發前請以 Google Maps 與官網最新資訊為準。`,
-      right: `6 張區域地圖・30 家店家・每家都有地圖連結<br>敬這座城市的鑊氣與炭火 — Selamat Jalan &amp; 慢慢吃`,
+      right: `6 張區域地圖・29 家店家・每家都有地圖連結<br>敬這座城市的鑊氣與炭火 — Selamat Jalan &amp; 慢慢吃`,
     },
   },
 
@@ -38,7 +38,7 @@ var GUIDE = {
     ["營業時間是地圖", "本指南多數店家營業時段刁鑽：黃美記只有三天中午、新九記下午四點半收攤、Hing Kee 下午三點才開。規劃順序請以「時段」優先於「區域」。"],
     ["吃法心法", "每站只點一道招牌、與同行者分食；一天抓 2–3 區就夠。熱帶午後常有雷陣雨，12:00–15:00 安排室內休息。"],
     ["清真與素食", "豬肉攤集中在 Z1、Z2、Z5、Z6 的華人店；穆斯林旅人可主攻 Congkak、Anak Baba、MTR 1924、Chee Meng 與 Z3 西區。素食者 MTR 1924 全素可吃。"],
-    ["認證狀態", "必比登清單每年更新（2027 版已新增 16 家入選店家）；本頁「必比登」狀態依官網現行清單，「老店情懷」四家為 2023–25 版曾入選。出行前建議再查 guide.michelin.com。"],
+    ["認證狀態", "必比登清單每年更新（2027 版已新增 16 家入選店家）；本頁「必比登」狀態依官網現行清單，「老店情懷」三家為 2023–25 版曾入選。出行前建議再查 guide.michelin.com。"],
   ],
 
   zones: [
@@ -47,7 +47,7 @@ var GUIDE = {
       id: "zone1", num: "Z1", alt: false,
       zh: "老城區・茨廠街與半山芭", en: "Old City Centre — Walkable",
       chip: "LRT Pasar Seni / Masjid Jamek 站・全程可步行",
-      brief: "步行圈：新九記牛腩麵、南香雞飯、來發啦啦麵、黃美記燒肉、方蓮砂煲、適苑酒家＋4 家老店情懷。",
+      brief: "步行圈：新九記牛腩麵、南香雞飯、來發啦啦麵、黃美記燒肉、方蓮砂煲、適苑酒家＋3 家老店情懷。",
       map: {
         vb: "0 0 900 430",
         decor: [
@@ -68,7 +68,6 @@ var GUIDE = {
           { x: 640, y: 290, n: "4", t: "bib", l: "黃美記燒肉", d: "below" },
           { x: 730, y: 250, n: "5", t: "bib", l: "方蓮炭火砂煲", d: "above" },
           { x: 800, y: 300, n: "6", t: "bib", l: "適苑酒家", d: "below" },
-          { x: 700, y: 375, n: "L4", t: "legacy", l: "獻記砂煲雞飯", d: "below" },
         ],
       },
       stops: [
@@ -100,8 +99,8 @@ var GUIDE = {
           addr: "55, Jalan Yew（Pudu）", hours: "11:30–15:30 / 17:30–21:00（週二休）", price: "$",
           q: "Foong Lian Claypot Jalan Yew Pudu Kuala Lumpur",
           dishes: [["炭火砂煲雞飯", "1986 年至今・雙種米調配", "招牌"], ["臘腸＋肝腸版", "油脂香氣滲進飯粒", "人氣"], ["加雞腿與鹹魚", "鹹香升級", "老饕"]],
-          story: "1986 年至今的炭火砂煲飯老攤。老師傅對火候的控制近乎偏執，每一煲都有完美的金黃鍋巴。腐皮卷與湯品也值得一併點上——就位於老店獻記的同一條 Jalan Yew 上。",
-          tip: "與獻記相距僅數百公尺，砂煲控可以兩家連吃比一比。" },
+          story: "1986 年至今的炭火砂煲飯老攤。老師傅對火候的控制近乎偏執，每一煲都有完美的金黃鍋巴。腐皮卷與湯品也值得一併點上，是 Jalan Yew 一帶的炭火代表。",
+          tip: "砂煲控想吃第二輪，可再排北區 Jalan Ipoh 的炭火砂煲（Z5，白天場、週三休）。" },
         { s: "full", num: "06", zh: "適苑酒家", en: "Sek Yuen Restaurant・1948", badge: "bib",
           addr: "313, Jalan Pudu", hours: "11:00–14:30 / 17:00–21:30（週一休）", price: "$$",
           q: "Sek Yuen Restaurant Jalan Pudu Kuala Lumpur",
@@ -109,7 +108,7 @@ var GUIDE = {
           story: "1948 年開業、吉隆坡現存最老的廣東酒家，三間相連老店屋中間那棟最有味道。柴火灶燒出的琵琶鴨皮脆肉嫩，是整個半山芭的味覺地標；老服務生與鐵窗花讓人一腳踏進 1948 年。",
           tip: "週一休；乳豬與宴客菜需預訂，散客傍晚五點開市前到最從容。" },
       ],
-      legacyIntro: "這四家是 2023–25 版指南的必比登人氣老店；最新版清單未再列入，但味道依舊，散步路線經過時值得一試。",
+      legacyIntro: "這三家是 2023–25 版指南的必比登人氣老店；最新版清單未再列入，但味道依舊，散步路線經過時值得一試。",
       legacy: [
         { num: "L1", zh: "鎰記茶餐室", en: "Yut Kee Restaurant・1928・Jalan Kamunting", badge: "legacy",
           q: "Yut Kee Restaurant Jalan Kamunting Kuala Lumpur",
@@ -120,9 +119,6 @@ var GUIDE = {
         { num: "L3", zh: "金蓮記", en: "Kim Lian Kee・1927・Jalan Hang Lekir", badge: "legacy",
           q: "Kim Lian Kee Jalan Hang Lekir Kuala Lumpur",
           dishes: [["福建炒麵", "", "≈ RM12"], ["滷麵 Loh Mee", "", "≈ RM10"], ["腐皮卷", "", "≈ RM8"]] },
-        { num: "L4", zh: "獻記砂煲雞飯", en: "Heun Kee Claypot Chicken Rice・9, Jalan Yew, Pudu", badge: "legacy",
-          q: "Heun Kee Claypot Chicken Rice Jalan Yew Pudu Kuala Lumpur",
-          dishes: [["炭火砂煲雞飯", "", "≈ RM16"], ["加臘腸＋鹹魚", "", "＋RM4"], ["海鮮豆腐", "", "≈ RM15"]] },
       ],
     },
 
@@ -273,7 +269,7 @@ var GUIDE = {
         { s: "mini", num: "1", zh: "Jalan Ipoh 砂煲雞飯", en: "Street Food・7 Jalan Batu Ambar, Taman Kok Lian", badge: "bib", hours: "10:00–17:00（週三休）",
           q: "Jalan Ipoh Claypot Chicken Rice Taman Kok Lian Kuala Lumpur",
           dishes: [["炭火砂煲雞飯", "廣式臘腸＋薑", "招牌"], ["加鹹魚", "香氣升級", "老饕"]],
-          note: "三十年炭火老攤，鍋底鍋巴是靈魂；白天場，與市中心砂煲雙雄各據一方。" },
+          note: "三十年炭火老攤，鍋底鍋巴是靈魂；白天場，與市中心的方蓮各據一方。" },
         { s: "mini", num: "2", zh: "Hor Poh Cuisine", en: "Hakkanese・36 Jalan 6/38D, Taman Sri Sinar, Segambut", badge: "bib", hours: "11:00–15:00 / 17:00–21:00（週二休）",
           q: "Hor Poh Cuisine Taman Sri Sinar Segambut",
           dishes: [["客家擂茶 Hor Poh Lui Cha", "芝麻花生薄荷研磨湯", "必點"], ["荷婆餃", "豆乾蒜苗酸菜薄皮餃", "人氣"]],
